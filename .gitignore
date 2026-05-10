@@ -1,0 +1,7 @@
+.DS_Store
+
+# personal expense data shouldnt be on github
+expenses.csv
+
+# exported files
+*.csv
